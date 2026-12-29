@@ -1,0 +1,11 @@
+measure,year,percent,low,high,how
+Emotional problems,2009,11.3,10.4,12.3,text
+Emotional problems,2015,15.3,,,supplement plot
+Emotional problems,2024,27.0,24.8,29.2,text
+Hyperactivity,2009,16.0,14.9,17.2,text
+Hyperactivity,2015,14.9,,,supplement plot
+Hyperactivity,2017,16.0,15.1,16.8,text
+Hyperactivity,2024,27.3,25.1,29.4,text
+Conduct problems,2009,13.5,12.4,14.7,text
+Conduct problems,2015,10.0,,,supplement plot
+Conduct problems,2024,11.3,9.6,13.0,text
